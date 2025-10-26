@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validação</title>
+    <link rel="stylesheet" href ="ValD.css">   
+</head>
+<body>
+    <header>
+        <h1>Validação de documento</h1>
+        <p>Para validarmos seu documento, é preciso digitar seus dados pessoais -</p>
+    </header>
+    <section>
+        <div>
+             Digite seu nome completo : <input type="string" name="espnome" id="espnome">
+            <p> Digite sua data de nasc. : <input type="number" name="espdata" id="espdt"></p> 
+            <p> Digite sua idade :  <input type="number" name="espidade" id="espid"></p> 
+            <p><input type="button" value="Enviar" onclick="enviar()"></p>
+        </div>
+        <select name="dados" id="dd" size="10"> <option></option></select>
+        <p><input type="button" value="Checar" onclick="checar()"></p> 
+    </section>
+    <section class="s2">
+        <div id="r">
+
+        </div>
+    </section>
+    <footer>
+        <p>&copy; ProjetoBásico </p>
+    </footer>
+    <script src="ValD.js"></script>
+</body>
+</html>

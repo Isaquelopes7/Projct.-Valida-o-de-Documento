@@ -1,0 +1,30 @@
+body{
+    background-color: burlywood;
+    font : normal 15pt Arial;
+}
+header{
+    color:black;
+    text-align: center;
+}
+section{
+    background-color: bisque;
+    padding: 10px;
+    border-radius: 10px;
+    width: 400px;
+}
+select{
+    width: 300px;
+}
+
+section.s2{
+   position: absolute;
+   top: 150px;
+   left: 600px;
+   width: 300px;
+   padding: 10px;
+}
+footer{
+    color: white;
+    text-align: center;
+    
+}
